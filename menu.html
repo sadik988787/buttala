@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Menu - Buttala Pasta UK</title>
+    <meta name="description"
+        content="Explore our delicious menu featuring authentic Italian pasta dishes, starters, desserts, and beverages. Fresh ingredients, traditional recipes.">
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">🍝 Buttala Pasta UK</a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="menu.html" class="nav-link active">Menu</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li><a href="booking.html" class="btn btn-primary">Book a Table</a></li>
+            </ul>
+            <div class="mobile-toggle" id="mobileToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Menu Header -->
+    <section class="section"
+        style="margin-top: 80px; background: linear-gradient(135deg, var(--primary-burgundy), var(--primary-burgundy-dark)); color: white; padding: var(--space-xl) 0;">
+        <div class="container text-center">
+            <h1>Our Menu</h1>
+            <p class="subtitle" style="color: var(--warm-cream);">Authentic Italian cuisine made with love and the
+                finest ingredients</p>
+        </div>
+    </section>
+
+    <!-- Menu Categories -->
+    <section class="section bg-cream">
+        <div class="container">
+            <div class="menu-categories">
+                <button class="category-btn active" data-category="all">All Dishes</button>
+                <button class="category-btn" data-category="starters">Starters</button>
+                <button class="category-btn" data-category="pastas">Pastas</button>
+                <button class="category-btn" data-category="desserts">Desserts</button>
+                <button class="category-btn" data-category="beverages">Beverages</button>
+            </div>
+
+            <!-- Menu Items Grid -->
+            <div class="menu-grid" id="menuGrid">
+                <!-- Starters -->
+                <div class="menu-item" data-category="starters">
+                    <img src="https://images.unsplash.com/photo-1608897013039-887f21d8c804?w=400&q=80" alt="Bruschetta"
+                        class="menu-item-image">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Bruschetta</h3>
+                            <span class="menu-item-price">£5.50</span>
+                        </div>
+                        <p class="menu-item-description">Toasted bread topped with fresh tomatoes, basil, garlic, and
+                            olive oil</p>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="starters">
+                    <img src="https://images.unsplash.com/photo-1541529086526-db283c563270?w=400&q=80"
+                        alt="Caprese Salad" class="menu-item-image">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Caprese Salad</h3>
+                            <span class="menu-item-price">£6.95</span>
+                        </div>
+                        <p class="menu-item-description">Fresh mozzarella, ripe tomatoes, and basil drizzled with
+                            balsamic glaze</p>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="starters">
+                    <img src="https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?w=400&q=80"
+                        alt="Garlic Bread" class="menu-item-image">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Garlic Bread</h3>
+                            <span class="menu-item-price">£4.50</span>
+                        </div>
+                        <p class="menu-item-description">Crispy Italian bread with garlic butter and herbs, served warm
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Pastas -->
+                <div class="menu-item" data-category="pastas">
+                    <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=400&q=80"
+                        alt="Spaghetti Carbonara" class="menu-item-image">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Spaghetti Carbonara</h3>
+                            <span class="menu-item-price">£12.95</span>
+                        </div>
+                        <p class="menu-item-description">Classic creamy pasta with crispy bacon, parmesan, and black
+                            pepper</p>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="pastas">
+                    <img src="https://images.unsplash.com/photo-1563379926898-05f4575a45d8?w=400&q=80"
+                        alt="Spaghetti Bolognese" class="menu-item-image">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Spaghetti Bolognese</h3>
+                            <span class="menu-item-price">£11.95</span>
+                        </div>
+                        <p class="menu-item-description">Rich meat sauce with tomatoes, herbs, and freshly grated
+                            parmesan</p>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="pastas">
+                    <img src="https://images.unsplash.com/photo-1622973536968-3ead9e780960?w=400&q=80"
+                        alt="Fettuccine Alfredo" class="menu-item-image">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Fettuccine Alfredo</h3>
+                            <span class="menu-item-price">£13.50</span>
+                        </div>
+                        <p class="menu-item-description">Luxurious creamy sauce with butter, parmesan, and fresh cream
+                        </p>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="pastas">
+                    <img src="https://images.unsplash.com/photo-1606787620819-8bdf0c44c293?w=400&q=80" alt="Penne Pesto"
+                        class="menu-item-image">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Penne Pesto</h3>
+                            <span class="menu-item-price">£12.50</span>
+                        </div>
+                        <p class="menu-item-description">Fresh basil pesto with pine nuts, cherry tomatoes, and parmesan
+                        </p>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="pastas">
+                    <img src="https://images.unsplash.com/photo-1645112411341-6c4fd023714a?w=400&q=80" alt="Lasagna"
+                        class="menu-item-image">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Classic Lasagna</h3>
+                            <span class="menu-item-price">£14.95</span>
+                        </div>
+                        <p class="menu-item-description">Layers of pasta with rich meat sauce, bechamel, and melted
+                            cheese</p>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="pastas">
+                    <img src="https://images.unsplash.com/photo-1611270629569-8b357cb88da9?w=400&q=80"
+                        alt="Penne Arrabbiata" class="menu-item-image">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Penne Arrabbiata</h3>
+                            <span class="menu-item-price">£11.50</span>
+                        </div>
+                        <p class="menu-item-description">Spicy tomato sauce with garlic, chili flakes, and fresh herbs
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Desserts -->
+                <div class="menu-item" data-category="desserts">
+                    <img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=400&q=80" alt="Tiramisu"
+                        class="menu-item-image">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Tiramisu</h3>
+                            <span class="menu-item-price">£6.50</span>
+                        </div>
+                        <p class="menu-item-description">Classic Italian dessert with coffee-soaked ladyfingers and
+                            mascarpone</p>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="desserts">
+                    <img src="https://images.unsplash.com/photo-1567327074888-c859de68d137?w=400&q=80" alt="Panna Cotta"
+                        class="menu-item-image">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Panna Cotta</h3>
+                            <span class="menu-item-price">£5.95</span>
+                        </div>
+                        <p class="menu-item-description">Silky smooth vanilla cream pudding with berry compote</p>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="desserts">
+                    <img src="https://images.unsplash.com/photo-1516849677043-ef67c9557e16?w=400&q=80" alt="Gelato"
+                        class="menu-item-image">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Italian Gelato</h3>
+                            <span class="menu-item-price">£4.95</span>
+                        </div>
+                        <p class="menu-item-description">Authentic gelato in various flavors: vanilla, chocolate,
+                            pistachio</p>
+                    </div>
+                </div>
+
+                <!-- Beverages -->
+                <div class="menu-item" data-category="beverages">
+                    <img src="https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?w=400&q=80" alt="Red Wine"
+                        class="menu-item-image">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Italian Red Wine</h3>
+                            <span class="menu-item-price">£18.00</span>
+                        </div>
+                        <p class="menu-item-description">Selection of premium Italian red wines from various regions</p>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="beverages">
+                    <img src="https://images.unsplash.com/photo-1585553616435-2dc0a54e271d?w=400&q=80" alt="White Wine"
+                        class="menu-item-image">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Italian White Wine</h3>
+                            <span class="menu-item-price">£16.00</span>
+                        </div>
+                        <p class="menu-item-description">Crisp and refreshing white wines from Italian vineyards</p>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="beverages">
+                    <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=400&q=80" alt="Espresso"
+                        class="menu-item-image">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Espresso</h3>
+                            <span class="menu-item-price">£2.95</span>
+                        </div>
+                        <p class="menu-item-description">Rich and aromatic Italian espresso coffee</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CTA -->
+            <div class="text-center mt-xl">
+                <h3 class="mb-md">Ready to Try Our Delicious Dishes?</h3>
+                <a href="booking.html" class="btn btn-primary" style="font-size: 1.125rem;">Book a Table Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Buttala Pasta UK</h3>
+                    <p>Bringing authentic Italian flavors to the heart of the UK. Fresh ingredients, traditional
+                        recipes, unforgettable experiences.</p>
+                    <div class="social-links">
+                        <a href="https://facebook.com/buttalapasta" target="_blank" class="social-link"
+                            aria-label="Facebook">📘</a>
+                        <a href="https://instagram.com/buttalapasta" target="_blank" class="social-link"
+                            aria-label="Instagram">📷</a>
+                        <a href="https://twitter.com/buttalapasta" target="_blank" class="social-link"
+                            aria-label="Twitter">🐦</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <p><a href="index.html">Home</a></p>
+                    <p><a href="menu.html">Menu</a></p>
+                    <p><a href="contact.html">Contact Us</a></p>
+                    <p><a href="booking.html">Book a Table</a></p>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p>📍 123 Pasta Street, London, UK</p>
+                    <p>📞 +44 20 1234 5678</p>
+                    <p>✉️ info@buttalapasta.co.uk</p>
+                    <p>🕐 Mon-Sun: 11:00 AM - 10:00 PM</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Buttala Pasta UK. All rights reserved. Crafted with ❤️ and fresh pasta.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+</body>
+
+</html>

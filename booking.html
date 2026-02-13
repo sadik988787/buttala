@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book a Table - Buttala Pasta UK</title>
+    <meta name="description"
+        content="Reserve your table at Buttala Pasta UK. Easy online booking for an authentic Italian dining experience. Book now!">
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">🍝 Buttala Pasta UK</a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="menu.html" class="nav-link">Menu</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li><a href="booking.html" class="btn btn-primary">Book a Table</a></li>
+            </ul>
+            <div class="mobile-toggle" id="mobileToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Booking Header -->
+    <section class="section"
+        style="margin-top: 80px; background: linear-gradient(135deg, var(--primary-burgundy), var(--primary-burgundy-dark)); color: white; padding: var(--space-xl) 0;">
+        <div class="container text-center">
+            <h1>Book a Table</h1>
+            <p class="subtitle" style="color: var(--warm-cream);">Reserve your spot for an unforgettable dining
+                experience</p>
+        </div>
+    </section>
+
+    <!-- Booking Form Section -->
+    <section class="section bg-cream">
+        <div class="container">
+            <div style="max-width: 800px; margin: 0 auto;">
+                <div
+                    style="background: var(--white); padding: var(--space-xl); border-radius: var(--radius-lg); box-shadow: var(--shadow-lg);">
+                    <h2 class="text-center mb-lg" style="color: var(--primary-burgundy);">Make a Reservation</h2>
+
+                    <form id="bookingForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="firstName" class="form-label">First Name *</label>
+                                <input type="text" id="firstName" name="firstName" class="form-input" required
+                                    placeholder="John">
+                            </div>
+                            <div class="form-group">
+                                <label for="lastName" class="form-label">Last Name *</label>
+                                <input type="text" id="lastName" name="lastName" class="form-input" required
+                                    placeholder="Doe">
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email" class="form-label">Email Address *</label>
+                                <input type="email" id="email" name="email" class="form-input" required
+                                    placeholder="john.doe@example.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="phone" class="form-label">Phone Number *</label>
+                                <input type="tel" id="phone" name="phone" class="form-input" required
+                                    placeholder="+44 20 1234 5678">
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="date" class="form-label">Reservation Date *</label>
+                                <input type="date" id="date" name="date" class="form-input" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="time" class="form-label">Reservation Time *</label>
+                                <select id="time" name="time" class="form-select" required>
+                                    <option value="">Select time...</option>
+                                    <option value="11:00">11:00 AM</option>
+                                    <option value="11:30">11:30 AM</option>
+                                    <option value="12:00">12:00 PM</option>
+                                    <option value="12:30">12:30 PM</option>
+                                    <option value="13:00">1:00 PM</option>
+                                    <option value="13:30">1:30 PM</option>
+                                    <option value="14:00">2:00 PM</option>
+                                    <option value="14:30">2:30 PM</option>
+                                    <option value="15:00">3:00 PM</option>
+                                    <option value="15:30">3:30 PM</option>
+                                    <option value="16:00">4:00 PM</option>
+                                    <option value="16:30">4:30 PM</option>
+                                    <option value="17:00">5:00 PM</option>
+                                    <option value="17:30">5:30 PM</option>
+                                    <option value="18:00">6:00 PM</option>
+                                    <option value="18:30">6:30 PM</option>
+                                    <option value="19:00">7:00 PM</option>
+                                    <option value="19:30">7:30 PM</option>
+                                    <option value="20:00">8:00 PM</option>
+                                    <option value="20:30">8:30 PM</option>
+                                    <option value="21:00">9:00 PM</option>
+                                    <option value="21:30">9:30 PM</option>
+                                    <option value="22:00">10:00 PM</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="guests" class="form-label">Number of Guests *</label>
+                            <select id="guests" name="guests" class="form-select" required>
+                                <option value="">Select number of guests...</option>
+                                <option value="1">1 Guest</option>
+                                <option value="2">2 Guests</option>
+                                <option value="3">3 Guests</option>
+                                <option value="4">4 Guests</option>
+                                <option value="5">5 Guests</option>
+                                <option value="6">6 Guests</option>
+                                <option value="7">7 Guests</option>
+                                <option value="8">8 Guests</option>
+                                <option value="9+">9+ Guests (We'll contact you)</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="specialRequests" class="form-label">Special Requests (Optional)</label>
+                            <textarea id="specialRequests" name="specialRequests" class="form-textarea"
+                                placeholder="Dietary requirements, special occasions, seating preferences, etc."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary"
+                            style="width: 100%; font-size: 1.125rem; margin-top: var(--space-md);">
+                            Confirm Booking
+                        </button>
+                    </form>
+
+                    <div id="confirmationMessage"
+                        style="display: none; margin-top: var(--space-lg); padding: var(--space-lg); background: linear-gradient(135deg, #d4edda, #c3e6cb); border-radius: var(--radius-md); text-align: center;">
+                        <h3 style="color: #155724; margin-bottom: var(--space-sm);">✅ Booking Confirmed!</h3>
+                        <p style="color: #155724;">Thank you for your reservation. We've sent a confirmation to your
+                            email. We look forward to serving you!</p>
+                    </div>
+                </div>
+
+                <!-- WhatsApp Booking Alternative -->
+                <div style="margin-top: var(--space-xl); text-align: center;">
+                    <div
+                        style="background: var(--white); padding: var(--space-xl); border-radius: var(--radius-lg); box-shadow: var(--shadow-md);">
+                        <h3 class="mb-md" style="color: var(--primary-burgundy);">Prefer to Book via WhatsApp?</h3>
+                        <p class="mb-lg">Click the button below to send us a message on WhatsApp and we'll help you book
+                            your table instantly.</p>
+                        <a href="https://wa.me/447700900123?text=Hi%2C%20I%27d%20like%20to%20book%20a%20table%20at%20Buttala%20Pasta%20UK"
+                            target="_blank" class="btn btn-gold" style="font-size: 1.125rem;">
+                            💬 Book via WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Info Section -->
+    <section class="section bg-white">
+        <div class="container">
+            <div class="section-title">
+                <h2>Good to Know</h2>
+            </div>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon">⏰</div>
+                    <h3 class="feature-title">Reservation Policy</h3>
+                    <p class="feature-description">We hold tables for 15 minutes. Please call if you're running late.
+                    </p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">🎂</div>
+                    <h3 class="feature-title">Special Occasions</h3>
+                    <p class="feature-description">Let us know about birthdays or anniversaries - we'll make it special!
+                    </p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">👥</div>
+                    <h3 class="feature-title">Large Groups</h3>
+                    <p class="feature-description">For parties of 9+, please call us directly for special arrangements.
+                    </p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">🍷</div>
+                    <h3 class="feature-title">Dietary Needs</h3>
+                    <p class="feature-description">We accommodate vegetarian, vegan, and gluten-free dietary
+                        requirements.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Buttala Pasta UK</h3>
+                    <p>Bringing authentic Italian flavors to the heart of the UK. Fresh ingredients, traditional
+                        recipes, unforgettable experiences.</p>
+                    <div class="social-links">
+                        <a href="https://facebook.com/buttalapasta" target="_blank" class="social-link"
+                            aria-label="Facebook">📘</a>
+                        <a href="https://instagram.com/buttalapasta" target="_blank" class="social-link"
+                            aria-label="Instagram">📷</a>
+                        <a href="https://twitter.com/buttalapasta" target="_blank" class="social-link"
+                            aria-label="Twitter">🐦</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <p><a href="index.html">Home</a></p>
+                    <p><a href="menu.html">Menu</a></p>
+                    <p><a href="contact.html">Contact Us</a></p>
+                    <p><a href="booking.html">Book a Table</a></p>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p>📍 123 Pasta Street, London, UK</p>
+                    <p>📞 +44 20 1234 5678</p>
+                    <p>✉️ info@buttalapasta.co.uk</p>
+                    <p>🕐 Mon-Sun: 11:00 AM - 10:00 PM</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Buttala Pasta UK. All rights reserved. Crafted with ❤️ and fresh pasta.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+</body>
+
+</html>
